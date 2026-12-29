@@ -7,21 +7,21 @@ ARG PHP_VERSION
 # We need PHP with several extensions
 RUN --mount=type=cache,target=/etc/apk/cache,sharing=locked \
 	apk add --update \
-	${PHP_VERSION}-apache2~8.4.27 \
-	${PHP_VERSION}-ctype~8.4.27 \
-	${PHP_VERSION}-dom~8.4.27 \
-	${PHP_VERSION}-gd~8.4.27 \
-	${PHP_VERSION}-iconv~8.4.27 \
-	${PHP_VERSION}-intl~8.4.27 \
-	${PHP_VERSION}-fileinfo~8.4.27 \
-	${PHP_VERSION}-xml~8.4.27 \
-	${PHP_VERSION}-ldap~8.4.27 \
-	${PHP_VERSION}-mbstring~8.4.27 \
-	${PHP_VERSION}-phar~8.4.27 \
-	${PHP_VERSION}-mysqli~8.4.27 \
-	${PHP_VERSION}-opcache~8.4.27 \
-	${PHP_VERSION}-session~8.4.27 \
-	${PHP_VERSION}-zip~8.4.27 \
+	${PHP_VERSION}-apache2~8.4.29 \
+	${PHP_VERSION}-ctype~8.4.29 \
+	${PHP_VERSION}-dom~8.4.29 \
+	${PHP_VERSION}-gd~8.4.29 \
+	${PHP_VERSION}-iconv~8.4.29 \
+	${PHP_VERSION}-intl~8.4.29 \
+	${PHP_VERSION}-fileinfo~8.4.29 \
+	${PHP_VERSION}-xml~8.4.29 \
+	${PHP_VERSION}-ldap~8.4.29 \
+	${PHP_VERSION}-mbstring~8.4.29 \
+	${PHP_VERSION}-phar~8.4.29 \
+	${PHP_VERSION}-mysqli~8.4.29 \
+	${PHP_VERSION}-opcache~8.4.29 \
+	${PHP_VERSION}-session~8.4.29 \
+	${PHP_VERSION}-zip~8.4.29 \
 	${PHP_VERSION}-pecl-apcu \
 	${PHP_VERSION}-pecl-imap \
 	${PHP_VERSION}-cli
