@@ -20,6 +20,7 @@ $installer = new Installer(OSTICKET_CONFIGFILE);
 $status = $installer->install(
     array(
         "name" => "my osticket-dockerized install",
+        "helpdesk_url" => getenv("OST_HELPDESK_URL") ?: die("Missing required environment variable for install: OST_HELPDESK_URL"),
         "email" => "osticket@docker.local",
         "fname" => "Admin",
         "lname" => "Admin",
@@ -45,6 +46,9 @@ if ($status) {
     var_dump($installer->errors);
     exit(1);
 }
+
+// Ensure that config will use an SSL connection going forward, using the existing code from bootstrap.php
+Bootstrap::connect();
 
 /**
  * Enable changing osticket configuration items

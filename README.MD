@@ -13,7 +13,7 @@ Configuration happens through environment variables. These are listed below. Add
 |---------------|---------|-------------|
 | `OST_SECRET_SALT` | *None, mandatory* | 32-character random string (generate [here](https://passwordsgenerator.net/?length=32&symbols=0&numbers=1&lowercase=1&uppercase=1&similar=1&ambiguous=0&client=1&autoselect=0))|
 | `OST_ADMIN_EMAIL` | *None, mandatory* | Email address used for database connection errors as well as the username for the first admin user |
-| `OST_HELPDESK_URL` | *None, optional* | URL of this osticket instance, used as 'helpdesk URL' |
+| `OST_HELPDESK_URL` | *None, mandatory* | URL of this osticket instance, used as 'helpdesk URL' |
 | `OST_HELPDESK_ONLINE` | *None, optional* | Boolean to indicate whether the helpdesk is accessible to non-admins |
 | `OST_ADMIN_PASSWD` | *None, mandatory* | The initial password for the admin user |
 | `OST_DBTYPE` | `mysql` | MySQL Database type |
@@ -45,7 +45,7 @@ Additionally, the container is configured to use 'opcache' for performance impro
 This repository contains 2 submodules, pull them using `git submodule update --init --recursive`
 
 ## Noteworthy changes
-Tags containing `-patches` are built from a fork of osTicket: https://github.com/rinkp/osticket-dockerized. Updates are rebased from the original to allow for easy comparisons. See the changes for 1.18.4 [here](https://github.com/osTicket/osTicket/compare/v1.18.4...rinkp:osTicket:v1.18.4-patches)
+Tags containing `-patches` are built from a fork of osTicket: https://github.com/rinkp/osticket-dockerized. Updates are rebased from the original to allow for easy comparisons. See the changes for 1.18.5 [here](https://github.com/osTicket/osTicket/compare/v1.18.5...rinkp:osTicket:v1.18.5-patches)
 
 For `osTicket-plugins`, the [patch](https://github.com/osticket/osticket-plugins/commit/3768801b06b7fb8ee9a5c779040ba28521e4f6b9) by @allen-ball is used pending [a pull request](https://github.com/osTicket/osTicket-plugins/pull/307) into the upstream repository.
 
